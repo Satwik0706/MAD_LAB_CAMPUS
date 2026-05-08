@@ -1,0 +1,196 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F0E8"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🎪 Create New Event"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="#2C1B14"
+            android:layout_marginBottom="24dp"/>
+
+        <!-- Event Title -->
+        <com.google.android.material.textfield.TextInputLayout
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            android:hint="Event Title"
+            app:boxStrokeColor="#6F4E37"
+            app:hintTextColor="#6F4E37">
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/etEventTitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="#2C1B14"/>
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- Club Kind Selection -->
+        <com.google.android.material.textfield.TextInputLayout
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox.ExposedDropdownMenu"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            android:hint="Kind of Event (Club)"
+            app:boxStrokeColor="#6F4E37"
+            app:hintTextColor="#6F4E37">
+            <AutoCompleteTextView
+                android:id="@+id/spinnerClub"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="none"
+                android:textColor="#2C1B14"/>
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- Club Name (Hidden or optional) -->
+        <com.google.android.material.textfield.TextInputLayout
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            android:hint="Specific Club Name (Optional)"
+            app:boxStrokeColor="#6F4E37"
+            app:hintTextColor="#6F4E37">
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/etClubName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="#2C1B14"/>
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- Dates with Pickers -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="12dp">
+            <com.google.android.material.textfield.TextInputLayout
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginEnd="8dp"
+                android:hint="Start Date"
+                app:boxStrokeColor="#6F4E37"
+                app:hintTextColor="#6F4E37">
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/etStartDate"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:focusable="false"
+                    android:clickable="true"
+                    android:textColor="#2C1B14"/>
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.textfield.TextInputLayout
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:hint="End Date"
+                app:boxStrokeColor="#6F4E37"
+                app:hintTextColor="#6F4E37">
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/etEndDate"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:focusable="false"
+                    android:clickable="true"
+                    android:textColor="#2C1B14"/>
+            </com.google.android.material.textfield.TextInputLayout>
+        </LinearLayout>
+
+        <!-- Fees -->
+        <com.google.android.material.textfield.TextInputLayout
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            android:hint="Registration Fees"
+            app:boxStrokeColor="#6F4E37"
+            app:hintTextColor="#6F4E37">
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/etFees"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="number"
+                android:textColor="#2C1B14"/>
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- Google Forms Link -->
+        <com.google.android.material.textfield.TextInputLayout
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            android:hint="Google Form Link"
+            app:boxStrokeColor="#6F4E37"
+            app:hintTextColor="#6F4E37">
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/etGoogleForm"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="textUri"
+                android:textColor="#2C1B14"/>
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- Poster Upload -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Event Posters"
+            android:textStyle="bold"
+            android:textColor="#2C1B14"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="8dp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnUploadFront"
+                style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginEnd="8dp"
+                android:text="Front Poster"
+                app:strokeColor="#6F4E37"
+                android:textColor="#6F4E37"/>
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnUploadBack"
+                style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Back Poster"
+                app:strokeColor="#6F4E37"
+                android:textColor="#6F4E37"/>
+        </LinearLayout>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnSubmitEvent"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:layout_marginTop="32dp"
+            android:text="Submit for Admin Approval"
+            android:backgroundTint="#6F4E37"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            app:cornerRadius="12dp"/>
+
+    </LinearLayout>
+</ScrollView>

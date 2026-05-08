@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F0E8"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🔍 Register Lost Item"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="#2C1B14"
+            android:layout_marginBottom="24dp"/>
+
+        <com.google.android.material.textfield.TextInputLayout
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            android:hint="Item Name"
+            app:boxStrokeColor="#6F4E37"
+            app:hintTextColor="#6F4E37">
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/etLostItemName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="#2C1B14"/>
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <com.google.android.material.textfield.TextInputLayout
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            android:hint="Description (Color, Shape, etc.)"
+            app:boxStrokeColor="#6F4E37"
+            app:hintTextColor="#6F4E37">
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/etLostDescription"
+                android:layout_width="match_parent"
+                android:layout_height="100dp"
+                android:gravity="top"
+                android:inputType="textMultiLine"
+                android:textColor="#2C1B14"/>
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <com.google.android.material.textfield.TextInputLayout
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            android:hint="Where it was found?"
+            app:boxStrokeColor="#6F4E37"
+            app:hintTextColor="#6F4E37">
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/etFoundLocation"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="#2C1B14"/>
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <com.google.android.material.textfield.TextInputLayout
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            android:hint="Where to collect it back?"
+            app:boxStrokeColor="#6F4E37"
+            app:hintTextColor="#6F4E37">
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/etCollectionPoint"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="#2C1B14"/>
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnSubmitLostItem"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:layout_marginTop="24dp"
+            android:text="Post Item"
+            android:backgroundTint="#6F4E37"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            app:cornerRadius="12dp"/>
+
+    </LinearLayout>
+</ScrollView>

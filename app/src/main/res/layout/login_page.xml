@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F0E8">
+
+    <!-- Coffee Steam Animation Layer -->
+    <RelativeLayout
+        android:id="@+id/animationLayout"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:alpha="0.4">
+        <!-- Floating coffee emojis will be added via code -->
+    </RelativeLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="24dp"
+            android:gravity="center_horizontal">
+
+            <!-- Coffee Header -->
+            <TextView
+                android:id="@+id/logoIcon"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="☕"
+                android:textSize="80sp"
+                android:layout_marginTop="40dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Campus Hub"
+                android:textSize="32sp"
+                android:textStyle="bold"
+                android:textColor="#2C1B14"
+                android:layout_marginTop="8dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Welcome Back!"
+                android:textSize="18sp"
+                android:textColor="#8B5A2B"
+                android:layout_marginTop="8dp"
+                android:layout_marginBottom="32dp"/>
+
+            <!-- Role Selection Dropdown -->
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/tilRole"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox.ExposedDropdownMenu"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp"
+                android:hint="Select Portal"
+                app:boxBackgroundColor="#ebdfce"
+                app:boxStrokeColor="#8B5A2B"
+                app:hintTextColor="#8B5A2B">
+
+                <AutoCompleteTextView
+                    android:id="@+id/actvRole"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:inputType="none"
+                    android:textColor="#2C1B14"
+                    android:padding="16dp"/>
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <!-- Password Input -->
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="24dp"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                app:boxBackgroundColor="#ebdfce"
+                app:boxStrokeColor="#8B5A2B"
+                app:hintTextColor="#8B5A2B"
+                app:endIconMode="password_toggle">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/etPassword"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="Password"
+                    android:textColor="#2C1B14"
+                    android:inputType="textPassword"/>
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <!-- Login Button -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnLogin"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:text="☕ Login"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="#2C1B14"
+                android:background="@drawable/nav_bg"
+                app:backgroundTint="@null"
+                app:cornerRadius="12dp"/>
+
+            <!-- User Portal Link -->
+            <TextView
+                android:id="@+id/tvUserPortal"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="✨ Continue as Student ✨"
+                android:textColor="#8B5A2B"
+                android:textStyle="bold"
+                android:textSize="16sp"
+                android:layout_marginTop="24dp"
+                android:padding="8dp"
+                android:clickable="true"
+                android:focusable="true"/>
+
+            <!-- Status Quote -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="IF FAILED LOGIC CONTACT YOUR CLUB ADMIN"
+                android:textSize="12sp"
+                android:textColor="#8B5A2B"
+                android:gravity="center"
+                android:layout_marginTop="48dp"
+                android:alpha="0.8"/>
+        </LinearLayout>
+    </ScrollView>
+</FrameLayout>
